@@ -1,0 +1,17 @@
+package com.Craftsman.KidsWallet.dto;
+
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import lombok.AllArgsConstructor;
+
+import java.time.LocalDateTime;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class fundReqDto {
+
+    private Double amount;
+    private String reason;
+    private LocalDateTime review_time;
+}
